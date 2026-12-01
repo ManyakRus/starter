@@ -21,7 +21,7 @@ func TestStart(t *testing.T) {
 	defer resp.Body.Close()
 
 	if resp.Status != "200 OK" {
-		t.Error("liveness_test.TestStart() error: Status != 200")
+		t.Error("readiness_test.TestStart() error: Status != 200")
 	}
 
 	contextmain.CancelContext()

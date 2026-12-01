@@ -976,6 +976,10 @@ golang.org/x/tools/internal/pkgbits
 golang.org/x/tools/internal/stdlib
 golang.org/x/tools/internal/typesinternal
 golang.org/x/tools/internal/versions
+# google.golang.org/genproto/googleapis/api v0.0.0-20260817212433-ac3dfec99bb1
+## explicit; go 1.25.0
+google.golang.org/genproto/googleapis/api
+google.golang.org/genproto/googleapis/api/annotations
 # google.golang.org/genproto/googleapis/rpc v0.0.0-20261026165753-2ffab32bce7e
 ## explicit; go 1.26.0
 google.golang.org/genproto/googleapis/rpc/status
@@ -1079,6 +1083,7 @@ google.golang.org/protobuf/reflect/protoreflect
 google.golang.org/protobuf/reflect/protoregistry
 google.golang.org/protobuf/runtime/protoiface
 google.golang.org/protobuf/runtime/protoimpl
+google.golang.org/protobuf/types/descriptorpb
 google.golang.org/protobuf/types/known/anypb
 google.golang.org/protobuf/types/known/durationpb
 google.golang.org/protobuf/types/known/timestamppb
@@ -1111,6 +1116,11 @@ gorm.io/gorm/logger
 gorm.io/gorm/migrator
 gorm.io/gorm/schema
 gorm.io/gorm/utils
+# opensource.tbank.ru/invest/invest-go v1.51.0
+## explicit; go 1.20
+opensource.tbank.ru/invest/invest-go/investgo
+opensource.tbank.ru/invest/invest-go/proto
+opensource.tbank.ru/invest/invest-go/retry
 # rsc.io/qr v0.2.0
 ## explicit
 rsc.io/qr
